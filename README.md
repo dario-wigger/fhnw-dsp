@@ -1,23 +1,24 @@
-# dsp_hs2023
+# dsp\_hs2023
 
-Course material for the course 'Einführung in Data Science mit Python' taking place in autumn semester 2023 (HS 2023).  
+Course material for the course 'Einführung in Data Science mit Python' taking
+place in autumn semester 2023 (HS 2023).
 
----
+***
 
 You have two options to work in our standardized Data Science software stack
 for this course. **Only what's running through A-Z in this stack will be graded.**
-1. Set up your own environment using docker (recommended).
-2. Use [https://jhub.cs.technik.fhnw.ch](https://jhub.cs.technik.fhnw.ch),
-   image `sgi_dsp_hs2023`
 
-For option 1, follow the instructions from beginning to end.  
+1. Set up your own environment using docker (recommended).
+2. Use <https://jhub.cs.technik.fhnw.ch>,
+    image `sgi_dsp_hs2023`
+
+For option 1, follow the instructions from beginning to end.
 
 For option 2, start your container on JHub and execute steps 3 & 4 (clone into
 your container on JHub, directory `persistent`). Submitting assignments again
 works the same way.
 
-
-## Setting up the Development Environment 
+## Setting up the Development Environment
 
 Docker is a platform for developing and running applications and it's very
 useful for developing Data Science codes in homogeneous environments as well.
@@ -27,13 +28,11 @@ standard python ml environment.
 After setting this up you'll be able to connect to JupyterLab inside your
 docker container on your local machine through your browser.
 
-
 ### 1. Install Docker on your computer
 
-Depending on your operating system you have to install docker in different ways.  
+Depending on your operating system you have to install docker in different ways.
 
 You'll find detailed instructions here: https://docs.docker.com/get-docker
-
 
 ### 2. Pull the Docker image
 
@@ -48,14 +47,14 @@ Choose scope `read_registry` und `write_registry` to generate the access token.
 $ docker login cr.gitlab.fhnw.ch -u <username> -p <token>
 
 # now pull the image
-$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023:v20230723
+$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723
 ```
 
 For Mac ARM architectures, ie. Mx processors, you can use the following image instead:
 
 ```bash
 # ARM / Mac M1/M2 processor image 
-$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023:v20230723_arm64
+$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723_arm64
 ```
 
 ### 3. Fork this repository
@@ -63,9 +62,8 @@ $ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023:v20230723_arm64
 Fork this repository to your own user space by pressing the fork button on the
 upper right.
 
-Add `@michael.graber` and `@florian.schaerer` as a maintainer to your fork. If
+Add `@mathias.graf` and `@florian.schaerer` as a maintainer to your fork. If
 you don't do this I won't see your submissions.
-
 
 ### 4. Clone your fork to your computer
 
@@ -73,12 +71,11 @@ For this you might wanna set up a ssh-key for your computer, see here:
 https://docs.gitlab.com/ee/ssh/
 
 In your fork on GitLab find the address with which you can clone your Repo.
-Clone into your dsp directory (MY_DSP_DIR) using:
+Clone into your dsp directory (MY\_DSP\_DIR) using:
 
 ```bash
 $ git clone MY_REPO_FORK
 ```
-
 
 ### 5. Start a dsp container on your machine
 
@@ -100,7 +97,6 @@ $ docker ps -a
 ### 7. Connect to your container through your browser
 
 Enter `http://localhost:8877/lab` in your browser.
-
 
 ### 8. Restart
 
@@ -127,7 +123,8 @@ $ git push
 **By pushing your commits to your personal fork on GitLab you will submit the
 graded Assignments!**
 
-If you want to fetch new assignments from the main branch of the upstream repo do as follows:
+If you want to fetch new assignments from the main branch of the upstream repo
+do as follows:
 
 ```bash
 # add the original repo as remote upstream 
