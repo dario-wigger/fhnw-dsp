@@ -62,7 +62,7 @@ $ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723_a
 Fork this repository to your own user space by pressing the fork button on the
 upper right.
 
-Add `@mathias.graf` and `@florian.schaerer` as a maintainer to your fork. If
+Add `@mathias.graf1` and `@florian.schaerer` as a maintainer to your fork. If
 you don't do this I won't see your submissions.
 
 ### 4. Clone your fork to your computer
@@ -85,7 +85,7 @@ $ docker run -d \
     --user root \
     -v MY_DSP_DIR:/home/jovyan/work/ \
     --name=dsp_hs2023 \
-    cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023:v20230723 start.sh jupyter lab --LabApp.token=''
+    cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723 start.sh jupyter lab --LabApp.token=''
 ```
 
 ### 6. Check that your container is running
