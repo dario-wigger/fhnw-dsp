@@ -5,18 +5,8 @@ place in autumn semester 2023 (HS 2023).
 
 ***
 
-You have two options to work in our standardized Data Science software stack
+You have to work in our standardized Data Science software stack
 for this course. **Only what's running through A-Z in this stack will be graded.**
-
-1. Set up your own environment using docker (recommended).
-2. Use <https://jhub.cs.technik.fhnw.ch>,
-    image `sgi_dsp_hs2023`
-
-For option 1, follow the instructions from beginning to end.
-
-For option 2, start your container on JHub and execute steps 3 & 4 (clone into
-your container on JHub, directory `persistent`). Submitting assignments again
-works the same way.
 
 ## Setting up the Development Environment
 
@@ -130,8 +120,8 @@ do as follows:
 # add the original repo as remote upstream 
 $ git remote add upstream git@gitlab.fhnw.ch:ml/courses/dsp/dsp_hs2023/dsp_hs2023.git
 
-# now whenever you want to merge the changes from the remote upstream repo, ie
-the one you forked from, you can do:
+# now whenever you want to merge the changes from the remote upstream repository
+# ie the one you forked from, you can do:
 $ git pull upstream main 
 ```
 
