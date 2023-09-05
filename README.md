@@ -27,8 +27,9 @@ You'll find detailed instructions here: https://docs.docker.com/get-docker
 ### 2. Pull the Docker image
 
 Authenticate to the GitLab Docker registry with a personal access token, see
-details
-[here](https://docs.gitlab.com/ee/user/packages/container_registry/#authenticating-to-the-gitlab-container-registry).
+
+[docs](https://docs.gitlab.com/ee/user/packages/container_registry/#authenticating-to-the-gitlab-container-registry) 
+and [settings](https://gitlab.fhnw.ch/-/profile/personal_access_tokens).
 
 Choose scope `read_registry` und `write_registry` to generate the access token.
 
