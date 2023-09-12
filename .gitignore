@@ -9,4 +9,5 @@
 *.aux
 *.log
 *.pyc
+*.idea/
 .vscode/
