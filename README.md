@@ -24,7 +24,15 @@ Depending on your operating system you have to install docker in different ways.
 
 You'll find detailed instructions here: https://docs.docker.com/get-docker
 
-### 2. Pull the Docker image
+### 2. Fork this repository
+
+Fork this repository to your own user space by pressing the fork button on the
+upper right.
+
+Add `@mathias.graf1` (the trailing "1" is not a typo) and `@florian.schaerer` as
+a maintainer to your fork. If you don't do this I won't see your submissions.
+
+### 3. Log in to docker
 
 Authenticate to the GitLab Docker registry with a personal access token, see
 
@@ -36,25 +44,7 @@ Choose scope `read_registry` und `write_registry` to generate the access token.
 ```bash
 # login to the FHNW GitLab docker registry first
 $ docker login cr.gitlab.fhnw.ch -u <username> -p <token>
-
-# now pull the image
-$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723
 ```
-
-For Mac ARM architectures, ie. Mx processors, you can use the following image instead:
-
-```bash
-# ARM / Mac M1/M2 processor image 
-$ docker pull cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723_arm64
-```
-
-### 3. Fork this repository
-
-Fork this repository to your own user space by pressing the fork button on the
-upper right.
-
-Add `@mathias.graf1` and `@florian.schaerer` as a maintainer to your fork. If
-you don't do this I won't see your submissions.
 
 ### 4. Clone your fork to your computer
 
@@ -66,6 +56,7 @@ Clone into your dsp directory (MY\_DSP\_DIR) using:
 
 ```bash
 $ git clone MY_REPO_FORK
+$ cd dsp_hs2023
 ```
 
 ### 5. Start a dsp container on your machine
@@ -74,7 +65,7 @@ $ git clone MY_REPO_FORK
 $ docker run -d \
     -p 8877:8888 \
     --user root \
-    -v MY_DSP_DIR:/home/jovyan/work/ \
+    -v $(pwd):/home/jovyan/work/ \
     --name=dsp_hs2023 \
     cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723 start.sh jupyter lab --LabApp.token=''
 ```
@@ -87,7 +78,7 @@ $ docker ps -a
 
 ### 7. Connect to your container through your browser
 
-Enter `http://localhost:8877/lab` in your browser.
+Enter [http://localhost:8877/lab](http://localhost:8877/lab) in your browser.
 
 ### 8. Restart
 
