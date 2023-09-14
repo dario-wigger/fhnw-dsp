@@ -30,7 +30,7 @@ Fork this repository to your own user space by pressing the fork button on the
 upper right.
 
 Add `@mathias.graf1` (the trailing "1" is not a typo) and `@florian.schaerer` as
-a maintainer to your fork. If you don't do this I won't see your submissions.
+a maintainer to your fork. If you don't do this we won't see your submissions for the graded assignments.
 
 ### 3. Log in to docker
 
@@ -61,6 +61,8 @@ $ cd dsp_hs2023
 
 ### 5. Start a dsp container on your machine
 
+Run the following command. If you are using a Mac with an ARM chip (The ones with an "M" in the name of the chip), add "_arm64" to the name of the container (instead of "dsp_hs2023:v20230723" write "dsp_hs2023:v20230723_arm64").
+
 ```bash
 $ docker run -d \
     -p 8877:8888 \
@@ -78,7 +80,7 @@ $ docker ps -a
 
 ### 7. Connect to your container through your browser
 
-Enter [http://localhost:8877/lab](http://localhost:8877/lab) in your browser.
+Enter [http://localhost:8877/lab](http://localhost:8877/lab) in your browser. You will see a jupyter lab which runs inside of the container.
 
 ### 8. Restart
 
@@ -105,8 +107,7 @@ $ git push
 **By pushing your commits to your personal fork on GitLab you will submit the
 graded Assignments!**
 
-If you want to fetch new assignments from the main branch of the upstream repo
-do as follows:
+New assignments (including the graded assignments) will not automatically appear in your fork of the repository, you have to fetch them from the main branch of the upstream repo. To do so, run:
 
 ```bash
 # add the original repo as remote upstream 
