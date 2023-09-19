@@ -61,7 +61,7 @@ $ cd dsp_hs2023
 
 ### 5. Start a dsp container on your machine
 
-Run the following command. If you are using a Mac with an ARM chip (The ones with an "M" in the name of the chip), add "_arm64" to the name of the container (instead of "dsp_hs2023:v20230723" write "dsp_hs2023:v20230723_arm64").
+Run the following command. If you are using a Mac with an ARM chip (The ones with an "M" in the name of the chip), add "_arm64" to the name of the container (instead of "dsp_hs2023:v20230823" write "dsp_hs2023:v20230823_arm64").
 
 ```bash
 $ docker run -d \
@@ -69,7 +69,7 @@ $ docker run -d \
     --user root \
     -v $(pwd):/home/jovyan/work/ \
     --name=dsp_hs2023 \
-    cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230723 start.sh jupyter lab --LabApp.token=''
+    cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230823 start.sh jupyter lab --LabApp.token=''
 ```
 
 ### 6. Check that your container is running
