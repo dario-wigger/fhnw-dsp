@@ -67,7 +67,7 @@ Run the following command. If you are using a Mac with an ARM chip (The ones wit
 $ docker run -d \
     -p 8877:8888 \
     --user root \
-    -v $(pwd):/home/jovyan/work/ \
+    -v "$(pwd)":/home/jovyan/work/ \
     --name=dsp_hs2023 \
     cr.gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023:v20230919 start.sh jupyter lab --LabApp.token=''
 ```
