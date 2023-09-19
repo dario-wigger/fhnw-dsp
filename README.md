@@ -107,7 +107,7 @@ $ git push
 **By pushing your commits to your personal fork on GitLab you will submit the
 graded Assignments!**
 
-New assignments (including the graded assignments) will not automatically appear in your fork of the repository, you have to fetch them from the main branch of the upstream repo. To do so, run:
+New assignments (including the graded assignments) will **not automatically appear** in your fork of the repository, you have to fetch them from the main branch of the upstream repo. To do so, run:
 
 ```bash
 # add the original repo as remote upstream 
