@@ -107,6 +107,8 @@ $ git push
 **By pushing your commits to your personal fork on GitLab you will submit the
 graded Assignments!**
 
+## Updating your fork
+
 New assignments (including the graded assignments) will **not automatically appear** in your fork of the repository, you have to fetch them from the main branch of the upstream repo. To do so, run:
 
 ```bash
@@ -116,6 +118,8 @@ $ git remote add upstream git@gitlab.fhnw.ch:ml/courses/dsp/dsp_hs2023/dsp_hs202
 # now whenever you want to merge the changes from the remote upstream repository
 # ie the one you forked from, you can do:
 $ git pull upstream main 
+
+# push the upstream changes to the forked remote repository
+$ git push
 ```
 
-.. and add some merge message in case you have to merge.
