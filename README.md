@@ -109,12 +109,28 @@ graded Assignments!**
 
 ## Updating your fork
 
-New assignments (including the graded assignments) will **not automatically appear** in your fork of the repository, you have to fetch them from the main branch of the upstream repo. To do so, run:
+New assignments (including the graded assignments) will **not automatically appear**
+in your fork of the repository, you have to fetch them from the main branch of the 
+upstream repo. If you have cloned your fork using **https**, add the upstream
+repository as https as well. If you used **ssh** to clone your fork, also use ssh
+for the upstream.
+
+### Adding the upstream repository using ssh
 
 ```bash
-# add the original repo as remote upstream 
+# add the original repo as remote upstream. You only have to do this once
 $ git remote add upstream git@gitlab.fhnw.ch:ml/courses/dsp/dsp_hs2023/dsp_hs2023.git
+```
 
+### Adding the upstream repository using https
+
+```bash
+# add the original repo as remote upstream. You only have to do this once
+$ git remote add upstream https://gitlab.fhnw.ch/ml/courses/dsp/dsp_hs2023/dsp_hs2023.git
+```
+
+### Pulling the upstream repository
+```bash
 # now whenever you want to merge the changes from the remote upstream repository
 # ie the one you forked from, you can do:
 $ git pull upstream main 
@@ -122,4 +138,3 @@ $ git pull upstream main
 # push the upstream changes to the forked remote repository
 $ git push
 ```
-
